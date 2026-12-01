@@ -6,7 +6,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-Visualization-11557C?style=flat)
 ![Colab](https://img.shields.io/badge/Google%20Colab-Ready-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 
-Projeto acadêmico desenvolvido para a disciplina de **Programação de Sistemas Especialistas em Python (AV2 e AV3) — Estatística Aplicada**, no **Centro Universitário Jorge Amado (UNIJORGE)**, sob orientação do professor **Igor Pimenta**.
+Projeto acadêmico desenvolvido para a disciplina de **Análise de Negócios com Uso de Big Data (AV3) — Estatística Aplicada**, no **Centro Universitário Jorge Amado (UNIJORGE)**, sob orientação do professor **Nirton Filho**.
 
 ---
 
