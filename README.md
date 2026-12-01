@@ -117,11 +117,12 @@ jupyter notebook
 
 ## Autores
 
+- **Alan Felipe dos Santos Silva**
 - **Arthur de Oliveira Silva**
 - **Felipe Matheus dos Santos Maia da Silva**
 - **Isaac Santos de Andrade**
 
-**Orientação:** Prof. Igor Pimenta — Centro Universitário Jorge Amado (UNIJORGE)
+**Orientação:** Prof. Nirton Filho — Centro Universitário Jorge Amado (UNIJORGE)
 
 ---
 
