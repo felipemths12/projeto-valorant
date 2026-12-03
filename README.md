@@ -117,7 +117,6 @@ jupyter notebook
 
 ## Autores
 
-- **Alan Felipe dos Santos Silva**
 - **Arthur de Oliveira Silva**
 - **Felipe Matheus dos Santos Maia da Silva**
 - **Isaac Santos de Andrade**
